@@ -1,3 +1,5 @@
+**English** · [Bahasa Indonesia](README.id.md)
+
 # Kelir
 
 ![A shadow puppet leaps through a forest on a lit wayang screen](docs/cover.jpg)
