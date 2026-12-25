@@ -17,6 +17,17 @@ A one-button rhythm platformer set on a wayang shadow puppet screen. You run on 
 
 ![The menu, with the six stages of the first world](docs/menu.jpg)
 
+## The six worlds
+
+| World | Setting | Giant |
+|---|---|---|
+| Alas Kembang | A flowering forest, where you learn both sides | Buta Alas |
+| Segara Biru | The sea, with planks that appear in turns | Naga Segara |
+| Gunung Geni | A volcano | Raja Geni |
+| Rawa Kabut | A foggy swamp | Laba Ireng |
+| Kraton Malam | A palace at night | Topeng Sewu |
+| Kahyangan | The home of the gods | Rajawali Wesi |
+
 ## How it's tested
 
 The physics runs without graphics or sound. A bot has to finish all 36 stages and reach every flower, including with taps that are 20 to 50 ms off the beat.
